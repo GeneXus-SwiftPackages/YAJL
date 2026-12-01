@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "YAJL",
-			url: "https://pkgs.genexus.dev/iOS/beta/YAJL-5.1.0-beta.22.xcframework.zip",
-			checksum: "24eecb452150e411b2a0818ea22cd1a9d2e51d52e787a34ab208c1cd0c63ed40"
+			url: "https://pkgs.genexus.dev/iOS/beta/YAJL-5.1.0-beta.24.xcframework.zip",
+			checksum: "d50eb7d707a7fb9b92cab1ce87dbeb6a63c7632e286abd75df9bef3cf5eb5f11"
 		)
 	]
 )
